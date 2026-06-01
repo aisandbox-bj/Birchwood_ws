@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://birchwood-advisory.com/sitemap.xml
